@@ -1,203 +1,138 @@
 <!DOCTYPE html>
-<html lang="pt-PT">
+<html lang="pt">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nô Bai 245 — Mobilidade Urbana, Táxi, Moto-Táxi e Entregas em Bissau</title>
-  <meta name="description" content="Peça táxi, carro particular, moto-táxi ou entregas em Bissau pelo telemóvel com preço definido antes de sair, código PIN e motoristas verificados." />
-  <meta name="keywords" content="Nô Bai 245, aplicativo de transporte Guiné-Bissau, táxi em Bissau, moto-táxi Bissau, entregas Bissau, app mobilidade Guiné-Bissau, chamar táxi Bissau">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://nobai245.com/">
+  <meta name="description" content="Peça táxi, carro particular, moto-táxi ou entregas em Bissau pelo telemóvel com preço definido antes de sair, código PIN, Central de Segurança e motoristas verificados." />
+  <meta name="theme-color" content="#0F172A" />
 
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="pt_PT">
-  <meta property="og:site_name" content="Nô Bai 245 Guiné-Bissau">
-  <meta property="og:title" content="Nô Bai 245 — Mobilidade e Entregas em Bissau (Já na Google Play)">
-  <meta property="og:description" content="O 1º aplicativo de mobilidade da Guiné-Bissau já está no ar! Sem taxas extras e 0% de comissão para motoristas até 15 de Janeiro de 2027.">
-  <meta property="og:url" content="https://nobai245.com/">
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nobai245.com/" />
+  <meta property="og:title" content="Nô Bai 245 — Mobilidade & Entregas em Bissau" />
+  <meta property="og:description" content="Viaje e envie encomendas em Bissau com preço definido antes de sair, código PIN de segurança e motoristas verificados." />
+  <meta property="og:image" content="https://nobai245.com/images/passageiro-mapa.png" />
 
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "name": "Nô Bai 245",
-        "url": "https://nobai245.com/",
-        "sameAs": [
-          "https://www.instagram.com/nobai245?gwpx=MWcyYzlsdm9uZ3ltZQ==",
-          "https://www.facebook.com/share/1KMobJaSys/",
-          "https://whatsapp.com/channel/0029Vb9BunVAjPXWNHPNAT0x"
-        ]
-      },
-      {
-        "@type": "MobileApplication",
-        "name": "Nô Bai 245 Passageiro",
-        "operatingSystem": "ANDROID",
-        "applicationCategory": "TravelApplication",
-        "description": "Aplicativo oficial de mobilidade urbana, táxi, moto-táxi e entregas em Bissau, Guiné-Bissau.",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "XOF" },
-        "installUrl": "https://play.google.com/store/apps/details?id=com.mamadubalde.nobai245passageiro"
-      },
-      {
-        "@type": "MobileApplication",
-        "name": "Nô Bai 245 Motorista",
-        "operatingSystem": "ANDROID",
-        "applicationCategory": "BusinessApplication",
-        "description": "Aplicativo para motoristas de táxi, carro particular e moto-táxi em Bissau com 0% de comissão até 15 de Janeiro de 2027.",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "XOF" },
-        "installUrl": "https://play.google.com/store/apps/details?id=com.mamadubalde.nobai245motorista"
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "A Guiné-Bissau já tem aplicativo de mobilidade e táxi?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Sim! O Nô Bai 245 é o aplicativo oficial de mobilidade urbana, táxi, moto-táxi e entregas da Guiné-Bissau, já disponível gratuitamente na Google Play Store para passageiros e motoristas."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Ninguém paga taxa até 15 de Janeiro de 2027?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Sim. Durante a campanha oficial até 15 de Janeiro de 2027, ninguém paga taxa de plataforma e os motoristas têm 0% de comissão."
-            }
-          }
-        ]
-      }
-    ]
-  }
-  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
 
   <style>
     :root {
-      --amber: #F59E0B;
-      --amber-dark: #D97706;
-      --emerald: #059669;
-      --emerald-dark: #047857;
       --navy: #0F172A;
       --slate: #334155;
       --muted: #64748B;
       --bg: #F8FAFC;
-      --white: #FFFFFF;
       --border: #E2E8F0;
+      --emerald: #059669;
+      --emerald-dark: #047857;
+      --amber: #F59E0B;
+      --amber-dark: #D97706;
     }
 
-    * { margin: 0; padding: 0; box-sizing: border-box; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg);
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
       color: var(--navy);
       line-height: 1.6;
     }
 
-    .promo-ribbon {
-      background: linear-gradient(90deg, #047857 0%, #059669 50%, #D97706 100%);
+    .top-bar {
+      background: linear-gradient(90deg, #047857, #059669);
       color: #FFFFFF;
       text-align: center;
-      padding: 10px 16px;
-      font-size: 13.5px;
-      font-weight: 700;
+      font-size: 13px;
+      padding: 9px 16px;
+      font-weight: 500;
     }
-    .promo-ribbon span {
-      background: rgba(15, 23, 42, 0.28);
-      padding: 2px 9px;
+    .top-bar span {
+      background: rgba(15, 23, 42, 0.25);
+      padding: 2px 10px;
       border-radius: 99px;
-      margin-right: 6px;
-      font-size: 11.5px;
+      font-weight: 700;
+      font-size: 11px;
       text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-right: 8px;
     }
 
     header {
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
-      padding: 15px 5%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
       position: sticky;
       top: 0;
-      z-index: 100;
-      gap: 14px;
-    }
-    .logo {
-      font-size: 24px;
-      font-weight: 900;
-      color: var(--navy);
-      text-decoration: none;
+      z-index: 900;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 5%;
       display: flex;
       align-items: center;
-      gap: 9px;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--navy);
+      font-size: 21px;
+      font-weight: 800;
     }
     .logo-badge {
       width: 36px;
       height: 36px;
       border-radius: 10px;
-      background: linear-gradient(135deg, var(--amber) 0%, var(--amber-dark) 100%);
-      color: #FFFFFF;
+      background: linear-gradient(135deg, var(--amber), var(--amber-dark));
+      color: var(--navy);
       display: flex;
       align-items: center;
       justify-content: center;
       font-size: 17px;
-      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.35);
     }
     .logo span { color: var(--emerald); }
-
     nav { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
-    nav a {
-      text-decoration: none;
-      color: var(--slate);
-      font-weight: 600;
-      font-size: 14.5px;
-      transition: color 0.2s;
-    }
+    nav a { text-decoration: none; color: var(--slate); font-size: 14px; font-weight: 600; transition: color 0.2s; }
     nav a:hover { color: var(--emerald); }
     .nav-cta {
       background: var(--navy);
       color: #FFFFFF !important;
-      padding: 9px 18px;
-      border-radius: 99px;
-      font-weight: 700 !important;
-      font-size: 13.5px !important;
+      padding: 10px 18px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
     }
     .nav-cta:hover { background: var(--emerald); }
 
     .hero {
-      background:
-        radial-gradient(circle at 85% 20%, rgba(16, 185, 129, 0.22) 0%, transparent 45%),
-        radial-gradient(circle at 15% 80%, rgba(245, 158, 11, 0.2) 0%, transparent 45%),
-        linear-gradient(145deg, #090D16 0%, #0F172A 60%, #1E293B 100%);
+      background: radial-gradient(circle at top right, #1E293B 0%, #0F172A 65%);
       color: #FFFFFF;
-      padding: 76px 5% 84px;
+      padding: 64px 5% 76px;
+      overflow: hidden;
     }
     .hero-inner {
       max-width: 1180px;
       margin: 0 auto;
       display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 42px;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
       align-items: center;
     }
     .live-pill {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: rgba(16, 185, 129, 0.16);
-      border: 1px solid rgba(52, 211, 153, 0.35);
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.35);
       color: #6EE7B7;
       padding: 6px 14px;
       border-radius: 99px;
       font-size: 12.5px;
-      font-weight: 800;
-      margin-bottom: 18px;
+      font-weight: 700;
+      margin-bottom: 20px;
     }
     .dot-pulse {
       width: 8px;
@@ -206,354 +141,185 @@
       background: #10B981;
       box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.25);
     }
-    .hero h1 {
-      font-size: 46px;
-      font-weight: 900;
-      line-height: 1.12;
-      letter-spacing: -0.025em;
-      margin-bottom: 18px;
-    }
+    .hero h1 { font-size: 44px; line-height: 1.14; font-weight: 800; margin-bottom: 18px; letter-spacing: -0.02em; }
     .hero h1 mark { background: none; color: var(--amber); }
-    .hero-desc {
-      font-size: 18px;
-      color: #CBD5E1;
-      margin-bottom: 30px;
-      max-width: 610px;
-    }
-
-    .cta-grid {
-      display: flex;
-      gap: 14px;
-      flex-wrap: wrap;
-      margin-bottom: 24px;
-    }
+    .hero-desc { font-size: 17px; color: #CBD5E1; margin-bottom: 28px; max-width: 580px; }
+    .cta-grid { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 26px; }
     .btn-play {
       display: inline-flex;
       align-items: center;
       gap: 12px;
-      padding: 14px 24px;
+      padding: 13px 20px;
       border-radius: 14px;
       text-decoration: none;
-      font-weight: 800;
-      transition: transform 0.2s;
+      transition: transform 0.2s, box-shadow 0.2s;
     }
     .btn-play:hover { transform: translateY(-2px); }
-    .btn-passenger {
-      background: linear-gradient(135deg, #10B981 0%, #059669 100%);
-      color: #FFFFFF;
-      box-shadow: 0 10px 25px rgba(5, 150, 105, 0.4);
-    }
-    .btn-driver {
-      background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
-      color: #0F172A;
-      box-shadow: 0 10px 25px rgba(245, 158, 11, 0.35);
-    }
     .btn-play i { font-size: 24px; }
-    .btn-play small {
+    .btn-play small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; opacity: 0.85; }
+    .btn-play strong { display: block; font-size: 15px; font-weight: 800; }
+    .btn-passenger { background: var(--emerald); color: #FFFFFF; box-shadow: 0 10px 25px rgba(5, 150, 105, 0.35); }
+    .btn-driver { background: var(--amber); color: var(--navy); box-shadow: 0 10px 25px rgba(245, 158, 11, 0.3); }
+    .trust-row { display: flex; gap: 18px; flex-wrap: wrap; font-size: 13.5px; color: #94A3B8; font-weight: 600; }
+    .trust-row i { color: #10B981; margin-right: 5px; }
+
+    .hero-phone-wrap { position: relative; display: flex; justify-content: center; }
+    .phone-frame {
+      width: 285px;
+      background: #090D16;
+      border-radius: 38px;
+      padding: 11px;
+      border: 2px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 28px 65px rgba(0, 0, 0, 0.55);
+      position: relative;
+    }
+    .phone-frame.light-frame {
+      background: #0F172A;
+      border-color: #CBD5E1;
+      box-shadow: 0 20px 45px rgba(15, 23, 42, 0.14);
+      width: 255px;
+      border-radius: 34px;
+      padding: 9px;
+      margin: 0 auto;
+    }
+    .phone-screen {
+      width: 100%;
+      aspect-ratio: 9 / 17.6;
+      border-radius: 28px;
+      overflow: hidden;
+      background: #111827;
+      position: relative;
+    }
+    .phone-frame.light-frame .phone-screen { border-radius: 25px; }
+    .phone-screen img {
+      width: 100%;
+      height: 112%;
+      object-fit: cover;
+      object-position: center 44%;
       display: block;
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      opacity: 0.88;
-      line-height: 1.1;
     }
-    .btn-play strong { display: block; font-size: 15.5px; line-height: 1.2; }
-
-    .trust-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-      font-size: 13px;
-      color: #94A3B8;
-      font-weight: 600;
-    }
-    .trust-row span { display: inline-flex; align-items: center; gap: 6px; }
-    .trust-row i { color: #34D399; }
-
-    .hero-card {
-      background: rgba(255, 255, 255, 0.06);
+    .floating-badge {
+      position: absolute;
+      background: rgba(15, 23, 42, 0.94);
       border: 1px solid rgba(255, 255, 255, 0.14);
-      backdrop-filter: blur(14px);
-      border-radius: 24px;
-      padding: 26px;
-      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.35);
-    }
-    .hero-card-badge {
-      display: inline-block;
-      background: rgba(245, 158, 11, 0.2);
-      color: #FCD34D;
-      border: 1px solid rgba(252, 211, 77, 0.35);
-      padding: 4px 11px;
-      border-radius: 99px;
-      font-size: 11.5px;
-      font-weight: 800;
-      margin-bottom: 14px;
-    }
-    .hero-card h3 { font-size: 21px; font-weight: 800; margin-bottom: 14px; color: #FFFFFF; }
-    .sim-route {
-      background: rgba(15, 23, 42, 0.65);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      border-radius: 14px;
-      padding: 14px;
-      margin-bottom: 14px;
-    }
-    .sim-point {
+      backdrop-filter: blur(10px);
+      color: #FFFFFF;
+      padding: 11px 15px;
+      border-radius: 16px;
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
       display: flex;
       align-items: center;
       gap: 10px;
-      font-size: 13.5px;
-      color: #E2E8F0;
-      padding: 5px 0;
+      font-size: 12.5px;
+      z-index: 5;
     }
-    .sim-pin-box {
-      background: rgba(16, 185, 129, 0.15);
-      border: 1px dashed #34D399;
-      border-radius: 12px;
-      padding: 12px;
+    .fb-top { top: 24px; left: -18px; }
+    .fb-bottom { bottom: 28px; right: -18px; }
+    .fb-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
       display: flex;
-      justify-content: space-between;
       align-items: center;
-      margin-bottom: 14px;
+      justify-content: center;
+      font-size: 15px;
+      flex-shrink: 0;
     }
-    .sim-pin-digits {
-      font-family: monospace;
-      font-size: 20px;
-      font-weight: 900;
-      letter-spacing: 3px;
-      color: #6EE7B7;
-    }
-    .sim-offer { font-size: 12.5px; color: #CBD5E1; text-align: center; }
 
-    .section {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 68px 5%;
-    }
-    .section-header {
-      text-align: center;
-      max-width: 720px;
-      margin: 0 auto 42px;
-    }
+    .section { max-width: 1180px; margin: 0 auto; padding: 72px 5%; }
+    .section-header { text-align: center; max-width: 720px; margin: 0 auto 48px; }
     .eyebrow {
       display: inline-block;
+      background: #ECFDF5;
+      color: var(--emerald-dark);
       font-size: 12px;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      color: var(--emerald);
-      background: #ECFDF5;
-      border: 1px solid #A7F3D0;
-      padding: 4px 12px;
+      padding: 5px 14px;
       border-radius: 99px;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
-    .section-header h2 {
-      font-size: 34px;
-      font-weight: 900;
-      letter-spacing: -0.02em;
-      color: var(--navy);
-      margin-bottom: 10px;
-    }
-    .section-header p { font-size: 16.5px; color: var(--muted); }
+    .section-header h2 { font-size: 33px; line-height: 1.2; font-weight: 800; margin-bottom: 12px; }
+    .section-header p { font-size: 16px; color: var(--muted); }
 
-    .campaign-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 22px;
-    }
-    .campaign-card { border-radius: 22px; padding: 30px; }
-    .campaign-card.driver-promo {
-      background: linear-gradient(145deg, #0F172A 0%, #1E293B 100%);
-      color: #FFFFFF;
-      border: 2px solid var(--amber);
-    }
-    .campaign-card.passenger-promo {
-      background: #FFFFFF;
-      color: var(--navy);
-      border: 2px solid #10B981;
-      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.05);
-    }
-    .promo-tag {
-      display: inline-block;
-      padding: 5px 12px;
-      border-radius: 99px;
-      font-size: 12px;
-      font-weight: 800;
-      margin-bottom: 14px;
-    }
-    .driver-promo .promo-tag { background: var(--amber); color: #0F172A; }
-    .passenger-promo .promo-tag { background: #ECFDF5; color: var(--emerald-dark); }
-    .campaign-card h3 { font-size: 24px; font-weight: 900; margin-bottom: 10px; }
-    .campaign-card p { font-size: 15px; margin-bottom: 20px; opacity: 0.92; }
-    .campaign-list { list-style: none; margin-bottom: 24px; }
-    .campaign-list li {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 14.5px;
-      margin-bottom: 10px;
-      font-weight: 600;
-    }
-
-    .cards-3 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 22px;
-    }
-    .feature-card {
-      background: #FFFFFF;
+    .showcase-wrap { background: #FFFFFF; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .tab-switch { display: flex; justify-content: center; gap: 12px; margin-bottom: 42px; flex-wrap: wrap; }
+    .tab-btn {
       border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 28px;
-      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04);
-      transition: transform 0.2s;
-    }
-    .feature-card:hover { transform: translateY(-4px); }
-    .icon-circle {
-      width: 50px;
-      height: 50px;
+      background: var(--bg);
+      color: var(--slate);
+      padding: 12px 24px;
       border-radius: 14px;
-      display: flex;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
       align-items: center;
-      justify-content: center;
-      font-size: 21px;
-      margin-bottom: 16px;
+      gap: 9px;
+      transition: all 0.2s;
     }
+    .tab-btn.active { background: var(--navy); color: #FFFFFF; border-color: var(--navy); box-shadow: 0 8px 20px rgba(15, 23, 42, 0.15); }
+    .screens-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 34px; justify-items: center; }
+    .screens-grid.hidden { display: none; }
+    .screen-item { text-align: center; max-width: 280px; }
+    .screen-item h3 { font-size: 17px; font-weight: 800; margin: 18px 0 6px; }
+    .screen-item p { font-size: 14px; color: var(--muted); }
+
+    .dual-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 24px; }
+    .profile-card { border-radius: 22px; padding: 32px; }
+    .card-driver { background: var(--navy); color: #FFFFFF; }
+    .card-passenger { background: #FFFFFF; color: var(--navy); border: 2px solid var(--emerald); box-shadow: 0 12px 30px rgba(15, 23, 42, 0.05); }
+    .promo-tag { display: inline-block; padding: 5px 12px; border-radius: 99px; font-size: 11.5px; font-weight: 800; margin-bottom: 14px; }
+    .card-driver .promo-tag { background: var(--amber); color: var(--navy); }
+    .card-passenger .promo-tag { background: #ECFDF5; color: var(--emerald-dark); }
+    .profile-card h3 { font-size: 23px; font-weight: 800; margin-bottom: 10px; }
+    .profile-card p { font-size: 15px; margin-bottom: 20px; opacity: 0.92; }
+    .check-list { list-style: none; margin-bottom: 24px; }
+    .check-list li { display: flex; align-items: center; gap: 10px; font-size: 14.5px; margin-bottom: 10px; font-weight: 600; }
+
+    .cards-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
+    .feature-card { background: #FFFFFF; border: 1px solid var(--border); border-radius: 20px; padding: 28px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04); transition: transform 0.2s; }
+    .feature-card:hover { transform: translateY(-4px); }
+    .icon-circle { width: 50px; height: 50px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 21px; margin-bottom: 16px; }
     .ic-green { background: #ECFDF5; color: var(--emerald); }
     .ic-amber { background: #FFFBEB; color: var(--amber-dark); }
     .ic-blue { background: #EFF6FF; color: #2563EB; }
     .feature-card h3 { font-size: 19px; font-weight: 800; margin-bottom: 8px; }
     .feature-card p { font-size: 14.5px; color: var(--muted); }
 
-    .steps-wrap {
-      background: #FFFFFF;
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-    .step-num {
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      background: var(--navy);
-      color: #FFFFFF;
-      font-weight: 900;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 14px;
-    }
+    .zones-box { background: #FFFFFF; border: 1px solid var(--border); border-radius: 22px; padding: 32px; text-align: center; }
+    .zone-pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 20px; }
+    .zone-pill { background: var(--bg); border: 1px solid var(--border); color: var(--slate); padding: 8px 16px; border-radius: 99px; font-size: 13.5px; font-weight: 600; }
+    .zone-pill i { color: var(--emerald); margin-right: 6px; }
 
-    /* Comunidade e Redes Sociais */
-    .social-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 18px;
-    }
-    .social-card {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      background: #FFFFFF;
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 20px 22px;
-      text-decoration: none;
-      color: var(--navy);
-      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
-      transition: transform 0.2s, border-color 0.2s;
-    }
+    .social-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .social-card { display: flex; align-items: center; gap: 16px; background: #FFFFFF; border: 1px solid var(--border); border-radius: 18px; padding: 20px 22px; text-decoration: none; color: var(--navy); box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04); transition: transform 0.2s, border-color 0.2s; }
     .social-card:hover { transform: translateY(-3px); border-color: var(--emerald); }
-    .social-icon {
-      width: 48px;
-      height: 48px;
-      border-radius: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 22px;
-      color: #FFFFFF;
-      flex-shrink: 0;
-    }
+    .social-icon { width: 48px; height: 48px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 22px; color: #FFFFFF; flex-shrink: 0; }
     .sc-wa { background: #25D366; }
     .sc-ig { background: linear-gradient(45deg, #F58529, #DD2A7B, #8134AF); }
     .sc-fb { background: #1877F2; }
     .social-card strong { display: block; font-size: 16px; font-weight: 800; }
     .social-card span { display: block; font-size: 13px; color: var(--muted); }
 
-    .faq-list {
-      max-width: 860px;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-    details.faq-item {
-      background: #FFFFFF;
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 18px 22px;
-    }
-    details.faq-item summary {
-      font-weight: 800;
-      font-size: 16px;
-      cursor: pointer;
-      color: var(--navy);
-      list-style: none;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-    }
+    .faq-list { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+    details.faq-item { background: #FFFFFF; border: 1px solid var(--border); border-radius: 16px; padding: 18px 22px; }
+    details.faq-item summary { font-weight: 800; font-size: 16px; cursor: pointer; color: var(--navy); list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
     details.faq-item summary::-webkit-details-marker { display: none; }
     details.faq-item p { margin-top: 12px; font-size: 14.5px; color: var(--slate); }
 
-    .privacy-box {
-      background: #FFFFFF;
-      border: 1px solid var(--border);
-      padding: 40px;
-      border-radius: 22px;
-      box-shadow: 0 8px 28px rgba(15, 23, 42, 0.04);
-    }
-    .privacy-box h2 {
-      font-size: 26px;
-      margin-bottom: 16px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
+    .privacy-box { background: #FFFFFF; border: 1px solid var(--border); padding: 40px; border-radius: 22px; box-shadow: 0 8px 28px rgba(15, 23, 42, 0.04); }
+    .privacy-box h2 { font-size: 26px; margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
     .privacy-box h2 i { color: var(--emerald); }
-    .privacy-box h3 {
-      font-size: 17px;
-      margin-top: 24px;
-      margin-bottom: 10px;
-      border-left: 4px solid var(--amber);
-      padding-left: 10px;
-    }
+    .privacy-box h3 { font-size: 17px; margin-top: 24px; margin-bottom: 10px; border-left: 4px solid var(--amber); padding-left: 10px; }
     .privacy-box p, .privacy-box li { font-size: 14.5px; color: var(--slate); margin-bottom: 10px; }
     .privacy-box ul { margin-left: 20px; }
 
-    footer {
-      background: var(--navy);
-      color: #94A3B8;
-      padding: 46px 5% 32px;
-      text-align: center;
-    }
-    .footer-links {
-      margin: 18px 0;
-      display: flex;
-      justify-content: center;
-      gap: 18px;
-      flex-wrap: wrap;
-    }
-    .footer-links a {
-      color: #E2E8F0;
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 600;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
+    footer { background: var(--navy); color: #94A3B8; padding: 46px 5% 32px; text-align: center; }
+    .footer-links { margin: 18px 0; display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; }
+    .footer-links a { color: #E2E8F0; text-decoration: none; font-size: 14px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; }
     .footer-links a:hover { color: var(--amber); }
 
     .wa-float {
@@ -576,10 +342,14 @@
     .wa-float:hover { background: #1EBE5D; }
 
     @media (max-width: 900px) {
-      .hero-inner { grid-template-columns: 1fr; }
-      .hero h1 { font-size: 34px; }
-      header { flex-direction: column; padding: 14px 4%; }
+      .hero-inner { grid-template-columns: 1fr; text-align: center; }
+      .hero h1 { font-size: 33px; }
+      .hero-desc { margin-left: auto; margin-right: auto; }
+      .cta-grid, .trust-row { justify-content: center; }
+      header { flex-direction: column; padding: 12px 4%; }
       nav { justify-content: center; gap: 14px; }
+      .fb-top { left: 4px; }
+      .fb-bottom { right: 4px; }
     }
     @media (max-width: 560px) {
       .btn-play { width: 100%; justify-content: center; }
@@ -589,7 +359,7 @@
 </head>
 <body>
 
-  <div class="promo-ribbon">
+  <div class="top-bar">
     <span>Mobilidade Urbana em Bissau</span> Peça táxi, carro, moto-táxi ou entregas pelo telemóvel com <strong>preço definido antes de sair</strong>.
   </div>
 
@@ -599,7 +369,8 @@
       Nô Bai<span>245</span>
     </a>
     <nav>
-      <a href="#beneficios">Benefícios</a>
+      <a href="#telas">O Aplicativo</a>
+      <a href="#beneficios">Vantagens</a>
       <a href="#servicos">Serviços</a>
       <a href="#seguranca">Segurança</a>
       <a href="#comunidade">Redes Sociais</a>
@@ -615,11 +386,11 @@
       <div>
         <div class="live-pill">
           <span class="dot-pulse"></span>
-          <span>1º App de Mobilidade da Guiné-Bissau • Já no Ar</span>
+          <span>1º App de Mobilidade &amp; Entregas da Guiné-Bissau</span>
         </div>
         <h1>A sua corrida rápida e segura em <mark>Bissau</mark>, sem esperar na rua.</h1>
         <p class="hero-desc">
-          O <strong>Nô Bai 245</strong> conectou a Guiné-Bissau à mobilidade moderna. Peça táxi, carro particular, moto-táxi ou entregas pelo telemóvel com preço definido antes de sair e motoristas verificados.
+          O <strong>Nô Bai 245</strong> conectou a Guiné-Bissau à mobilidade moderna. Peça táxi, carro particular, moto-táxi ou entregas de lojas e restaurantes com preço transparente e motoristas verificados.
         </p>
 
         <div class="cta-grid">
@@ -642,56 +413,139 @@
 
         <div class="trust-row">
           <span><i class="fa-solid fa-circle-check"></i> Dinheiro, Orange Money &amp; Telecel</span>
-          <span><i class="fa-solid fa-circle-check"></i> Código PIN de Segurança</span>
-          <span><i class="fa-solid fa-circle-check"></i> Central 24h em Bissau</span>
+          <span><i class="fa-solid fa-circle-check"></i> Central de Segurança 112 &amp; PIN</span>
+          <span><i class="fa-solid fa-circle-check"></i> Suporte 24h em Bissau</span>
         </div>
       </div>
 
-      <div class="hero-card">
-        <span class="hero-card-badge">🇬🇼 TECNOLOGIA FEITA PARA BISSAU</span>
-        <h3>Viaje com tranquilidade todos os dias</h3>
-
-        <div class="sim-route">
-          <div class="sim-point">
-            <i class="fa-solid fa-circle-dot" style="color: #10B981;"></i>
-            <span>Origem: <strong>Praça / Bandim / Aeroporto</strong></span>
-          </div>
-          <div class="sim-point">
-            <i class="fa-solid fa-location-dot" style="color: #F59E0B;"></i>
-            <span>Destino: <strong>Qualquer bairro de Bissau</strong></span>
-          </div>
-        </div>
-
-        <div class="sim-pin-box">
+      <div class="hero-phone-wrap">
+        <div class="floating-badge fb-top">
+          <div class="fb-icon" style="background: #ECFDF5; color: #059669;"><i class="fa-solid fa-shield-halved"></i></div>
           <div>
-            <div style="font-size: 11.5px; color: #A7F3D0; font-weight: 700;">CÓDIGO PIN DE EMBARQUE</div>
-            <div style="font-size: 12px; color: #CBD5E1;">Confirme antes de entrar no veículo</div>
+            <strong style="display: block;">Embarque com PIN</strong>
+            <span style="color: #94A3B8; font-size: 11.5px;">Motoristas 100% verificados</span>
           </div>
-          <div class="sim-pin-digits">4829</div>
         </div>
 
-        <p class="sim-offer">
-          Tarifa transparente antes da partida, embarque protegido por PIN e suporte local 24h em Bissau.
-        </p>
+        <div class="phone-frame">
+          <div class="phone-screen">
+            <img src="images/passageiro-mapa.png" alt="Tela inicial do aplicativo Nô Bai 245 Passageiro em Bissau" />
+          </div>
+        </div>
+
+        <div class="floating-badge fb-bottom">
+          <div class="fb-icon" style="background: #FFFBEB; color: #D97706;"><i class="fa-solid fa-bag-shopping"></i></div>
+          <div>
+            <strong style="display: block;">Nô Bai Food &amp; Shop</strong>
+            <span style="color: #94A3B8; font-size: 11.5px;">Restaurantes, farmácias e lojas</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
+  <!-- GALERIA INTERATIVA COM AS TELAS REAIS -->
+  <section id="telas" class="showcase-wrap">
+    <div class="section">
+      <div class="section-header">
+        <span class="eyebrow">Por Dentro da Tecnologia</span>
+        <h2>Conheça o Nô Bai 245 no seu telemóvel</h2>
+        <p>Explore as telas reais dos aplicativos de Passageiro e Motorista desenvolvidos para a Guiné-Bissau.</p>
+      </div>
+
+      <div class="tab-switch">
+        <button type="button" class="tab-btn active" onclick="switchTab('passageiro', this)">
+          <i class="fa-solid fa-mobile-screen-button"></i> App Passageiro &amp; Shop
+        </button>
+        <button type="button" class="tab-btn" onclick="switchTab('motorista', this)">
+          <i class="fa-solid fa-steering-wheel"></i> App Motorista &amp; Frota
+        </button>
+      </div>
+
+      <!-- TELAS PASSAGEIRO -->
+      <div id="grid-passageiro" class="screens-grid">
+        <div class="screen-item">
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/passageiro-mapa.png" alt="Mapa e Categorias" /></div></div>
+          <h3>Mapa e Categorias</h3>
+          <p>Escolha Viagem, Moto, Enviar ou Comida com GPS de alta precisão em Bissau.</p>
+        </div>
+
+        <div class="screen-item">
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/passageiro-trajeto.png" alt="Definir Trajeto e Bairros de Bissau" /></div></div>
+          <h3>Bairros e Pontos de Bissau</h3>
+          <p>Seleção inteligente de bairros, paragens extras e pontos de referência locais.</p>
+        </div>
+
+        <div class="screen-item">
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/passageiro-food.png" alt="Nô Bai Food e Shop" /></div></div>
+          <h3>Nô Bai Food &amp; Shop</h3>
+          <p>Restaurantes, farmácias e lojas de Bissau com entrega moto rastreada.</p>
+        </div>
+
+        <div class="screen-item">
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/passageiro-lojas.png" alt="Departamentos e Lojas" /></div></div>
+          <h3>Departamentos e Lojas</h3>
+          <p>Eletrónicos, cosméticos, mercado e refeições num só catálogo.</p>
+        </div>
+
+        <div class="screen-item">
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/passageiro-wallet.png" alt="Nô Bai Wallet" /></div></div>
+          <h3>Nô Bai Wallet &amp; Perfil</h3>
+          <p>Gestão de saldo disponível, extrato e assistente de voz integrado.</p>
+        </div>
+
+        <div class="screen-item">
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/passageiro-menu.png" alt="Menu Inteligente" /></div></div>
+          <h3>Menu Inteligente</h3>
+          <p>Atalhos para Casa, Trabalho, Contatos de Emergência e Central de Ajuda.</p>
+        </div>
+
+        <div class="screen-item">
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/passageiro-cadastro.png" alt="Registo Rápido" /></div></div>
+          <h3>Registo em Segundos</h3>
+          <p>Crie a sua conta apenas com nome e número de telemóvel +245.</p>
+        </div>
+      </div>
+
+      <!-- TELAS MOTORISTA -->
+      <div id="grid-motorista" class="screens-grid hidden">
+        <div class="screen-item">
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/motorista-ganhos.png" alt="Relatório de Ganhos" /></div></div>
+          <h3>Relatório de Ganhos</h3>
+          <p>Rendimento semanal detalhado e pagamento automático após cada corrida.</p>
+        </div>
+
+        <div class="screen-item">
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/motorista-perfil.png" alt="Perfil do Motorista" /></div></div>
+          <h3>Perfil Verificado &amp; Mobile Money</h3>
+          <p>Gestão do veículo registado e recebimentos via Orange Money e Telecel.</p>
+        </div>
+
+        <div class="screen-item">
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/motorista-cadastro.png" alt="Cadastro e Documentação" /></div></div>
+          <h3>Validação Digital</h3>
+          <p>Envio rápido de selfie e carta de condução diretamente pelo telemóvel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFÍCIOS -->
   <section id="beneficios" class="section">
     <div class="section-header">
       <span class="eyebrow">Vantagens da Plataforma</span>
-      <h2>Mobilidade moderna, segura e eficiente para Bissau</h2>
-      <p>Conectamos passageiros, motoristas e empresas locais com tecnologia rápida, transparência tarifária e acompanhamento em tempo real.</p>
+      <h2>Soluções completas para quem circula e trabalha</h2>
+      <p>Uma plataforma única que liga passageiros, motoristas profissionais e estabelecimentos comerciais.</p>
     </div>
 
-    <div class="campaign-grid">
-      <div class="campaign-card driver-promo">
+    <div class="dual-grid">
+      <div class="profile-card card-driver">
         <span class="promo-tag">PARA MOTORISTAS &amp; MOTOQUEIROS</span>
         <h3>Mais corridas e autonomia no seu dia a dia</h3>
         <p>Cadastre o seu táxi, carro particular ou motorizada e receba pedidos de passageiros próximos diretamente no seu telemóvel, sem precisar rodar vazio.</p>
-        <ul class="campaign-list">
-          <li><i class="fa-solid fa-check" style="color: #F59E0B;"></i> Cadastro rápido e validação digital direto pelo aplicativo</li>
-          <li><i class="fa-solid fa-check" style="color: #F59E0B;"></i> Solicitações próximas que reduzem o gasto de combustível</li>
+        <ul class="check-list">
+          <li><i class="fa-solid fa-check" style="color: #F59E0B;"></i> Cadastro digital em 3 etapas com validação rápida</li>
+          <li><i class="fa-solid fa-check" style="color: #F59E0B;"></i> Chamadas por proximidade que economizam combustível</li>
           <li><i class="fa-solid fa-check" style="color: #F59E0B;"></i> Suporte dedicado em Bissau presencialmente e via WhatsApp</li>
         </ul>
         <a href="https://play.google.com/store/apps/details?id=com.mamadubalde.nobai245motorista" target="_blank" rel="noopener" class="btn-play btn-driver" style="width: 100%; justify-content: center;">
@@ -703,13 +557,13 @@
         </a>
       </div>
 
-      <div class="campaign-card passenger-promo">
+      <div class="profile-card card-passenger">
         <span class="promo-tag">PARA PASSAGEIROS &amp; EMPRESAS</span>
         <h3>Viagens seguras e entregas sob medida</h3>
         <p>Desloque-se pela cidade ou envie encomendas da sua loja com conforto, previsibilidade de valor e rastreamento completo no mapa.</p>
-        <ul class="campaign-list">
+        <ul class="check-list">
           <li><i class="fa-solid fa-check" style="color: #059669;"></i> Saiba o preço exato da viagem antes de confirmar o pedido</li>
-          <li><i class="fa-solid fa-check" style="color: #059669;"></i> Pague em dinheiro (FCFA), Orange Money ou Telecel</li>
+          <li><i class="fa-solid fa-check" style="color: #059669;"></i> Pague em dinheiro (XOF), Orange Money ou Telecel</li>
           <li><i class="fa-solid fa-check" style="color: #059669;"></i> Motoristas verificados com foto, matrícula e código PIN</li>
         </ul>
         <a href="https://play.google.com/store/apps/details?id=com.mamadubalde.nobai245passageiro" target="_blank" rel="noopener" class="btn-play btn-passenger" style="width: 100%; justify-content: center;">
@@ -723,97 +577,87 @@
     </div>
   </section>
 
+  <!-- SERVIÇOS -->
   <section id="servicos" class="section" style="padding-top: 10px;">
     <div class="section-header">
       <span class="eyebrow">Tudo num só aplicativo</span>
-      <h2>Escolha como quer circular em Bissau</h2>
-      <p>Opções rápidas e económicas adaptadas à rotina de quem vive e trabalha na Guiné-Bissau.</p>
+      <h2>Escolha como quer circular ou enviar em Bissau</h2>
+      <p>Opções ágeis e acessíveis adaptadas à rotina de quem vive e empreende na Guiné-Bissau.</p>
     </div>
 
     <div class="cards-3">
       <div class="feature-card">
         <div class="icon-circle ic-amber"><i class="fa-solid fa-motorcycle"></i></div>
         <h3>Moto-Táxi Nô Bai</h3>
-        <p>Ideal para deslocações rápidas no dia a dia, evitando engarrafamentos com tarifas acessíveis a partir de <strong>500 FCFA</strong>.</p>
+        <p>Ideal para deslocações rápidas no dia a dia, evitando engarrafamentos com tarifas transparentes.</p>
       </div>
 
       <div class="feature-card">
         <div class="icon-circle ic-green"><i class="fa-solid fa-taxi"></i></div>
         <h3>Táxi &amp; Carro Particular</h3>
-        <p>Mais conforto e espaço para ir ao trabalho, faculdade, aeroporto ou viajar em família com preço transparente.</p>
+        <p>Mais conforto e espaço para ir ao trabalho, faculdade, aeroporto ou viajar em família com tranquilidade.</p>
       </div>
 
       <div class="feature-card">
-        <div class="icon-circle ic-blue"><i class="fa-solid fa-box-open"></i></div>
-        <h3>Entregas Rápidas</h3>
-        <p>Envie documentos, compras e pedidos de restaurantes ou lojas com acompanhamento em tempo real no mapa.</p>
+        <div class="icon-circle ic-blue"><i class="fa-solid fa-bag-shopping"></i></div>
+        <h3>Entregas &amp; Food Shop</h3>
+        <p>Envie documentos ou peça refeições, farmácia e compras de lojas locais com entrega rastreada por PIN.</p>
       </div>
     </div>
   </section>
 
-  <section id="como-funciona" class="steps-wrap">
-    <div class="section">
-      <div class="section-header">
-        <span class="eyebrow">Simples e Rápido</span>
-        <h2>Como pedir a sua corrida em 3 passos</h2>
-      </div>
-
-      <div class="cards-3">
-        <div class="feature-card">
-          <div class="step-num">1</div>
-          <h3>Baixe na Google Play</h3>
-          <p>Instale gratuitamente o <strong>Nô Bai 245 Passageiro</strong> e crie a sua conta em menos de 1 minuto com o seu telemóvel.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="step-num">2</div>
-          <h3>Escolha o destino</h3>
-          <p>Indique onde está e para onde vai. O aplicativo mostra imediatamente o valor da viagem e o motorista mais próximo.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="step-num">3</div>
-          <h3>Confirme o PIN e viaje</h3>
-          <p>Ao encontrar o motorista, informe o seu código PIN de 4 dígitos para iniciar a corrida com total segurança.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="seguranca" class="section">
+  <!-- SEGURANÇA -->
+  <section id="seguranca" class="section" style="padding-top: 10px;">
     <div class="section-header">
       <span class="eyebrow">Proteção em cada trajeto</span>
-      <h2>Segurança pensada para passageiros e motoristas</h2>
-      <p>O Nô Bai 245 conta com tecnologia de monitoramento ativo 24 horas por dia em Bissau.</p>
+      <h2>Central de Segurança ativa 24 horas por dia</h2>
+      <p>Ferramentas integradas no aplicativo para garantir total tranquilidade a passageiros e motoristas.</p>
     </div>
 
     <div class="cards-3">
       <div class="feature-card">
         <div class="icon-circle ic-green"><i class="fa-solid fa-id-card"></i></div>
-        <h3>Motoristas 100% Verificados</h3>
-        <p>Todos os motoristas passam por verificação rigorosa de Bilhete de Identidade, Carta de Condução e documentos do veículo antes de ficarem online.</p>
+        <h3>Documentação Validada</h3>
+        <p>Todos os motoristas passam por verificação de Bilhete de Identidade, Carta de Condução e documentos do veículo.</p>
       </div>
 
       <div class="feature-card">
         <div class="icon-circle ic-amber"><i class="fa-solid fa-key"></i></div>
-        <h3>Código PIN Obrigatório</h3>
-        <p>A viagem só inicia quando você fornece o código PIN ao motorista, garantindo que entrou no carro ou moto certa.</p>
+        <h3>Código PIN de Embarque</h3>
+        <p>A viagem só começa quando você informa o seu código PIN ao motorista, confirmando o veículo correto.</p>
       </div>
 
       <div class="feature-card">
         <div class="icon-circle ic-blue"><i class="fa-solid fa-shield-halved"></i></div>
-        <h3>RideCheck GPS &amp; Botão S.O.S.</h3>
-        <p>O sistema acompanha o trajeto por GPS, alerta em caso de desvio de rota e oferece botão de emergência ligado à nossa Central.</p>
+        <h3>Partilha GPS &amp; Alarme S.O.S.</h3>
+        <p>Envie a sua rota ao vivo para contactos de confiança e acione a central ou emergência (112) com um toque.</p>
+      </div>
+    </div>
+
+    <div class="zones-box" style="margin-top: 40px;">
+      <span class="eyebrow">Cobertura Local</span>
+      <h3 style="font-size: 22px; font-weight: 800; margin-bottom: 6px;">Atendimento em toda a cidade de Bissau</h3>
+      <p style="font-size: 14.5px; color: var(--muted);">Solicite corridas e entregas a partir de qualquer ponto da capital:</p>
+      <div class="zone-pills">
+        <span class="zone-pill"><i class="fa-solid fa-location-dot"></i> Aeroporto Osvaldo Vieira</span>
+        <span class="zone-pill"><i class="fa-solid fa-location-dot"></i> Praça / Centro</span>
+        <span class="zone-pill"><i class="fa-solid fa-location-dot"></i> Bandim</span>
+        <span class="zone-pill"><i class="fa-solid fa-location-dot"></i> Bairro d'Ajuda</span>
+        <span class="zone-pill"><i class="fa-solid fa-location-dot"></i> Quelele</span>
+        <span class="zone-pill"><i class="fa-solid fa-location-dot"></i> Cuntum</span>
+        <span class="zone-pill"><i class="fa-solid fa-location-dot"></i> Antula</span>
+        <span class="zone-pill"><i class="fa-solid fa-location-dot"></i> Santa Luzia</span>
+        <span class="zone-pill"><i class="fa-solid fa-location-dot"></i> Alto Bandim</span>
       </div>
     </div>
   </section>
 
-  <!-- CANAIS OFICIAIS E REDES SOCIAIS -->
+  <!-- CANAIS OFICIAIS -->
   <section id="comunidade" class="section" style="padding-top: 10px;">
     <div class="section-header">
       <span class="eyebrow">Canais Oficiais</span>
-      <h2>Acompanhe as novidades e promoções do Nô Bai 245</h2>
-      <p>Entre no nosso canal oficial do WhatsApp e siga as nossas redes sociais para receber avisos de bónus, atualizações e campanhas em Bissau.</p>
+      <h2>Acompanhe as novidades do Nô Bai 245</h2>
+      <p>Entre no nosso canal oficial do WhatsApp e siga as nossas redes sociais para atualizações e novidades em Bissau.</p>
     </div>
 
     <div class="social-grid">
@@ -821,7 +665,7 @@
         <div class="social-icon sc-wa"><i class="fa-brands fa-whatsapp"></i></div>
         <div>
           <strong>Canal Oficial WhatsApp</strong>
-          <span>Novidades, bónus e avisos em tempo real</span>
+          <span>Novidades e avisos em tempo real</span>
         </div>
       </a>
 
@@ -843,6 +687,7 @@
     </div>
   </section>
 
+  <!-- FAQ -->
   <section id="faq" class="section" style="padding-top: 10px;">
     <div class="section-header">
       <span class="eyebrow">Tire as suas dúvidas</span>
@@ -851,32 +696,33 @@
 
     <div class="faq-list">
       <details class="faq-item" open>
-        <summary>A Guiné-Bissau já tem aplicativo de mobilidade e táxi? <i class="fa-solid fa-chevron-down"></i></summary>
-        <p>Sim! O <strong>Nô Bai 245</strong> é o aplicativo oficial de mobilidade urbana, táxi, moto-táxi e entregas da Guiné-Bissau. Tanto o aplicativo de Passageiro quanto o de Motorista já estão publicados em produção na Google Play Store.</p>
-      </details>
-
-      <details class="faq-item">
-        <summary>Como funciona o cálculo do preço das corridas e entregas? <i class="fa-solid fa-chevron-down"></i></summary>
-        <p>O valor da viagem ou entrega é calculado automaticamente pela distância e categoria escolhida, sendo apresentado no aplicativo <strong>antes de você confirmar o pedido</strong>, sem surpresas no destino.</p>
+        <summary>Como funciona o pedido de corrida ou entrega no Nô Bai 245? <i class="fa-solid fa-chevron-down"></i></summary>
+        <p>Instale o aplicativo <strong>Nô Bai 245 Passageiro</strong> na Google Play Store, escolha o ponto de partida e o destino em Bissau. O aplicativo calcula o valor exato antes de confirmar e liga você ao motorista verificado mais próximo.</p>
       </details>
 
       <details class="faq-item">
         <summary>Quais formas de pagamento posso usar em Bissau? <i class="fa-solid fa-chevron-down"></i></summary>
-        <p>Você pode pagar as suas corridas em <strong>dinheiro (FCFA)</strong> diretamente ao motorista ou através de carteiras móveis locais como <strong>Orange Money</strong> e <strong>Telecel (antigo MTN MoMo)</strong>.</p>
+        <p>Você pode pagar as suas corridas e entregas em <strong>dinheiro (XOF / FCFA)</strong> diretamente ao motorista ou através de carteiras móveis locais como <strong>Orange Money</strong> e <strong>Telecel</strong>, além do saldo na <strong>Nô Bai Wallet</strong>.</p>
       </details>
 
       <details class="faq-item">
-        <summary>Como faço para me cadastrar como motorista ou motoqueiro? <i class="fa-solid fa-chevron-down"></i></summary>
-        <p>Baixe o aplicativo <strong>Nô Bai 245 Motorista</strong> na Google Play Store, preencha os seus dados, envie foto do Bilhete de Identidade, Carta de Condução e documento do veículo. Se precisar de ajuda na aprovação, fale connosco pelo WhatsApp.</p>
+        <summary>Como o Código PIN e a Central de Segurança protegem a viagem? <i class="fa-solid fa-chevron-down"></i></summary>
+        <p>Cada pedido gera um código PIN exclusivo de 4 dígitos que deve ser informado ao motorista no momento do embarque. Além disso, o aplicativo permite partilhar a rota GPS em tempo real com contactos de confiança e acionar o botão de emergência.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Como faço para trabalhar como motorista ou cadastrar a minha loja? <i class="fa-solid fa-chevron-down"></i></summary>
+        <p>Para dirigir, baixe o <strong>Nô Bai 245 Motorista</strong> na Google Play e conclua o cadastro em 3 etapas com Bilhete de Identidade, Carta de Condução e documento do veículo. Para cadastrar restaurantes ou lojas no <strong>Nô Bai Food &amp; Shop</strong>, aceda à opção <em>Vender no App</em> ou fale connosco pelo WhatsApp.</p>
       </details>
     </div>
   </section>
 
+  <!-- PRIVACIDADE -->
   <section id="privacidade" class="section" style="padding-top: 10px;">
     <div class="privacy-box">
       <h2><i class="fa-solid fa-shield-halved"></i> Política de Privacidade</h2>
       <p><strong>Última atualização:</strong> Dezembro de 2026</p>
-      <p>A <strong>Nô Bai 245</strong> compromete-se a proteger a privacidade e a segurança dos dados pessoais dos nossos usuários (Passageiros e Motoristas). Esta Política explica como recolhemos, usamos e protegemos as suas informações.</p>
+      <p>A <strong>Nô Bai 245</strong> compromete-se a proteger a privacidade e a segurança dos dados pessoais dos nossos usuários (Passageiros, Motoristas e Lojas Parceiras). Esta Política explica como recolhemos, usamos e protegemos as suas informações.</p>
 
       <h3>1. Dados que Recolhemos</h3>
       <ul>
@@ -887,9 +733,9 @@
 
       <h3>2. Como Usamos as Suas Informações</h3>
       <ul>
-        <li>Para conectar passageiros aos motoristas mais próximos em Bissau.</li>
+        <li>Para conectar passageiros e lojas aos motoristas mais próximos em Bissau.</li>
         <li>Para processar pagamentos e garantir a transparência tarifária da plataforma.</li>
-        <li>Para prestar suporte ao cliente e resolver incidentes de emergência (acionamento do RideCheck e botão S.O.S.).</li>
+        <li>Para prestar suporte ao cliente e resolver incidentes de emergência (acionamento da Central de Segurança e botão S.O.S.).</li>
       </ul>
 
       <h3>3. Partilha de Informações</h3>
@@ -903,7 +749,7 @@
       <p>Utilizamos criptografia avançada. Você pode solicitar a exclusão total da sua conta e dos seus dados a qualquer momento entrando em contato com a nossa equipe de suporte. Os dados serão apagados em até 7 dias úteis.</p>
 
       <h3>5. Contacto</h3>
-      <p>Para dúvidas, suporte ou aprovação rápida de motorista, envie um e-mail para <a href="mailto:nobai245gw@gmail.com" style="color: var(--emerald); font-weight: 700; text-decoration: none;">nobai245gw@gmail.com</a> ou fale no WhatsApp <a href="https://wa.me/245957341832" target="_blank" rel="noopener" style="color: var(--emerald); font-weight: 700; text-decoration: none;">+245 95 734 18 32</a>.</p>
+      <p>Para dúvidas, suporte ou aprovação de parceiros, envie um e-mail para <a href="mailto:nobai245gw@gmail.com" style="color: var(--emerald); font-weight: 700; text-decoration: none;">nobai245gw@gmail.com</a> ou fale no WhatsApp <a href="https://wa.me/245957341832" target="_blank" rel="noopener" style="color: var(--emerald); font-weight: 700; text-decoration: none;">+245 95 734 18 32</a>.</p>
     </div>
   </section>
 
@@ -925,5 +771,13 @@
     <span>Suporte WhatsApp</span>
   </a>
 
+  <script>
+    function switchTab(tab, btn) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('grid-passageiro').classList.toggle('hidden', tab !== 'passageiro');
+      document.getElementById('grid-motorista').classList.toggle('hidden', tab !== 'motorista');
+    }
+  </script>
 </body>
 </html>
