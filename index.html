@@ -101,7 +101,7 @@
       box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
     }
     .logo span { color: var(--emerald); }
-    nav { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+    nav { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
     nav a { text-decoration: none; color: var(--slate); font-size: 14px; font-weight: 600; transition: color 0.2s; }
     nav a:hover { color: var(--emerald); }
     .nav-cta {
@@ -174,6 +174,39 @@
     .trust-row { display: flex; gap: 18px; flex-wrap: wrap; font-size: 13.5px; color: #94A3B8; font-weight: 600; }
     .trust-row i { color: #10B981; margin-right: 5px; }
 
+    /* BARRA DE CREDIBILIDADE */
+    .stats-strip {
+      background: #FFFFFF;
+      border-bottom: 1px solid var(--border);
+      padding: 26px 5%;
+    }
+    .stats-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 20px;
+    }
+    .stat-box {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .stat-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: #ECFDF5;
+      color: var(--emerald);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+    .stat-box strong { display: block; font-size: 16px; font-weight: 800; color: var(--navy); }
+    .stat-box span { font-size: 13px; color: var(--muted); }
+
     /* MOLDURA DE SMARTPHONE PREMIUM */
     .hero-phone-wrap { position: relative; display: flex; justify-content: center; }
     .phone-frame {
@@ -184,6 +217,7 @@
       border: 2px solid rgba(255, 255, 255, 0.18);
       box-shadow: 0 32px 70px rgba(0, 0, 0, 0.58), 0 0 0 1px rgba(255,255,255,0.06);
       position: relative;
+      cursor: pointer;
     }
     .phone-frame::before {
       content: "";
@@ -274,7 +308,7 @@
     .section-header p { font-size: 16px; color: var(--muted); }
 
     /* GALERIA INTERATIVA */
-    .showcase-wrap { background: #FFFFFF; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .showcase-wrap { background: #FFFFFF; border-bottom: 1px solid var(--border); }
     .tab-switch { display: flex; justify-content: center; gap: 12px; margin-bottom: 44px; flex-wrap: wrap; }
     .tab-btn {
       border: 1px solid var(--border);
@@ -302,13 +336,55 @@
       border-radius: 26px;
       padding: 24px 18px 22px;
       transition: transform 0.25s, box-shadow 0.25s;
+      position: relative;
     }
     .screen-item:hover {
       transform: translateY(-5px);
       box-shadow: 0 16px 36px rgba(15, 23, 42, 0.08);
     }
+    .step-pill {
+      display: inline-block;
+      background: #FEF3C7;
+      color: #92400E;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 3px 10px;
+      border-radius: 99px;
+      margin-bottom: 12px;
+    }
+    .step-pill.green {
+      background: #ECFDF5;
+      color: var(--emerald-dark);
+    }
     .screen-item h3 { font-size: 17px; font-weight: 800; margin: 18px 0 6px; color: var(--navy); }
     .screen-item p { font-size: 13.5px; color: var(--muted); line-height: 1.5; }
+
+    /* COMO FUNCIONA */
+    .steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+    .step-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 30px;
+      position: relative;
+    }
+    .step-number {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: var(--navy);
+      color: var(--amber);
+      font-weight: 800;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+    .step-card h3 { font-size: 19px; font-weight: 800; margin-bottom: 8px; }
+    .step-card p { font-size: 14.5px; color: var(--muted); }
 
     /* DUPLO PERFIL */
     .dual-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 24px; }
@@ -322,6 +398,21 @@
     .profile-card p { font-size: 15px; margin-bottom: 20px; opacity: 0.92; }
     .check-list { list-style: none; margin-bottom: 24px; }
     .check-list li { display: flex; align-items: center; gap: 10px; font-size: 14.5px; margin-bottom: 10px; font-weight: 600; }
+
+    /* BANNER LOJAS & RESTAURANTES */
+    .merchant-banner {
+      background: linear-gradient(135deg, #064E3B 0%, #0F172A 100%);
+      color: #FFFFFF;
+      border-radius: 26px;
+      padding: 42px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 32px;
+      align-items: center;
+      margin-top: 24px;
+    }
+    .merchant-banner h3 { font-size: 28px; font-weight: 800; margin-bottom: 12px; line-height: 1.2; }
+    .merchant-banner p { color: #CBD5E1; font-size: 15.5px; margin-bottom: 22px; }
 
     /* CARDS 3 */
     .cards-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
@@ -370,6 +461,27 @@
     .footer-links a { color: #E2E8F0; text-decoration: none; font-size: 14px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; }
     .footer-links a:hover { color: var(--amber); }
 
+    /* LIGHTBOX MODAL */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(9, 13, 22, 0.88);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 2000;
+      padding: 24px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-height: 88vh;
+      max-width: 92vw;
+      border-radius: 24px;
+      border: 2px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+    }
+
     .wa-float {
       position: fixed;
       right: 20px;
@@ -390,7 +502,7 @@
     .wa-float:hover { background: #1EBE5D; }
 
     @media (max-width: 900px) {
-      .hero-inner { grid-template-columns: 1fr; text-align: center; }
+      .hero-inner, .merchant-banner { grid-template-columns: 1fr; text-align: center; }
       .hero h1 { font-size: 34px; }
       .hero-desc { margin-left: auto; margin-right: auto; }
       .cta-grid, .trust-row { justify-content: center; }
@@ -402,6 +514,7 @@
     @media (max-width: 560px) {
       .btn-play { width: 100%; justify-content: center; }
       .privacy-box { padding: 26px 18px; }
+      .merchant-banner { padding: 28px 20px; }
     }
   </style>
 </head>
@@ -418,8 +531,8 @@
     </a>
     <nav>
       <a href="#telas">O Aplicativo</a>
+      <a href="#como-funciona">Como Funciona</a>
       <a href="#beneficios">Vantagens</a>
-      <a href="#servicos">Serviços</a>
       <a href="#seguranca">Segurança</a>
       <a href="#comunidade">Redes Sociais</a>
       <a href="#privacidade">Privacidade</a>
@@ -475,7 +588,7 @@
           </div>
         </div>
 
-        <div class="phone-frame">
+        <div class="phone-frame" onclick="openLightbox('/images/passageiro-mapa.jpg')">
           <div class="phone-screen">
             <img src="/images/passageiro-mapa.jpg" alt="Tela inicial do aplicativo Nô Bai 245 Passageiro em Bissau" />
           </div>
@@ -492,13 +605,47 @@
     </div>
   </section>
 
-  <!-- GALERIA INTERATIVA COM AS TELAS REAIS -->
+  <!-- BARRA DE DESTAQUES -->
+  <div class="stats-strip">
+    <div class="stats-inner">
+      <div class="stat-box">
+        <div class="stat-icon"><i class="fa-solid fa-shield-halved"></i></div>
+        <div>
+          <strong>Frota 100% Verificada</strong>
+          <span>BI, Carta e matrícula validados</span>
+        </div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-icon"><i class="fa-solid fa-wallet"></i></div>
+        <div>
+          <strong>Pagamento Flexível</strong>
+          <span>XOF, Orange Money e Telecel</span>
+        </div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-icon"><i class="fa-solid fa-bolt"></i></div>
+        <div>
+          <strong>Repasse Imediato</strong>
+          <span>Motoristas recebem após cada corrida</span>
+        </div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-icon"><i class="fa-solid fa-headset"></i></div>
+        <div>
+          <strong>Suporte Local 24/7</strong>
+          <span>Equipa dedicada em Bissau</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GALERIA INTERATIVA COM AS TELAS REAIS EM SEQUÊNCIA -->
   <section id="telas" class="showcase-wrap">
     <div class="section">
       <div class="section-header">
         <span class="eyebrow">Por Dentro da Tecnologia</span>
         <h2>Conheça o Nô Bai 245 no seu telemóvel</h2>
-        <p>Explore as telas reais dos aplicativos de Passageiro e Motorista desenvolvidos para a Guiné-Bissau.</p>
+        <p>Clique em qualquer telemóvel para ampliar e veja passo a passo como funcionam os aplicativos de Passageiro e Motorista.</p>
       </div>
 
       <div class="tab-switch">
@@ -513,91 +660,131 @@
       <!-- TELAS PASSAGEIRO -->
       <div id="grid-passageiro" class="screens-grid">
         <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/passageiro-mapa.jpg" alt="Mapa e Categorias" /></div></div>
+          <span class="step-pill green">Tela Principal</span>
+          <div class="phone-frame light-frame" onclick="openLightbox('/images/passageiro-mapa.jpg')"><div class="phone-screen"><img src="/images/passageiro-mapa.jpg" alt="Mapa e Categorias" /></div></div>
           <h3>Mapa e Categorias</h3>
           <p>Escolha Viagem, Moto, Enviar ou Comida com GPS de alta precisão em Bissau.</p>
         </div>
 
         <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/passageiro-trajeto.jpg" alt="Definir Trajeto e Bairros de Bissau" /></div></div>
+          <span class="step-pill green">Destino</span>
+          <div class="phone-frame light-frame" onclick="openLightbox('/images/passageiro-trajeto.jpg')"><div class="phone-screen"><img src="/images/passageiro-trajeto.jpg" alt="Definir Trajeto e Bairros de Bissau" /></div></div>
           <h3>Bairros e Pontos de Bissau</h3>
           <p>Seleção inteligente de bairros, paragens extras e pontos de referência locais.</p>
         </div>
 
         <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/passageiro-food.jpg" alt="Nô Bai Food e Shop" /></div></div>
+          <span class="step-pill green">Entregas &amp; Comida</span>
+          <div class="phone-frame light-frame" onclick="openLightbox('/images/passageiro-food.jpg')"><div class="phone-screen"><img src="/images/passageiro-food.jpg" alt="Nô Bai Food e Shop" /></div></div>
           <h3>Nô Bai Food &amp; Shop</h3>
           <p>Restaurantes, farmácias e lojas de Bissau com entrega moto rastreada.</p>
         </div>
 
         <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/passageiro-lojas.jpg" alt="Departamentos e Lojas" /></div></div>
+          <span class="step-pill green">Catálogo</span>
+          <div class="phone-frame light-frame" onclick="openLightbox('/images/passageiro-lojas.jpg')"><div class="phone-screen"><img src="/images/passageiro-lojas.jpg" alt="Departamentos e Lojas" /></div></div>
           <h3>Departamentos e Lojas</h3>
           <p>Eletrónicos, cosméticos, mercado e refeições num só catálogo.</p>
         </div>
 
         <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/passageiro-wallet.jpg" alt="Nô Bai Wallet" /></div></div>
+          <span class="step-pill green">Carteira</span>
+          <div class="phone-frame light-frame" onclick="openLightbox('/images/passageiro-wallet.jpg')"><div class="phone-screen"><img src="/images/passageiro-wallet.jpg" alt="Nô Bai Wallet" /></div></div>
           <h3>Nô Bai Wallet &amp; Perfil</h3>
           <p>Gestão de saldo disponível, extrato e assistente de voz integrado.</p>
         </div>
 
         <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/passageiro-menu.jpg" alt="Menu Inteligente" /></div></div>
+          <span class="step-pill green">Atalhos</span>
+          <div class="phone-frame light-frame" onclick="openLightbox('/images/passageiro-menu.jpg')"><div class="phone-screen"><img src="/images/passageiro-menu.jpg" alt="Menu Inteligente" /></div></div>
           <h3>Menu Inteligente</h3>
           <p>Atalhos para Casa, Trabalho, Contatos de Emergência e Central de Ajuda.</p>
         </div>
 
         <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/passageiro-cadastro.jpg" alt="Registo Rápido" /></div></div>
+          <span class="step-pill green">Registo</span>
+          <div class="phone-frame light-frame" onclick="openLightbox('/images/passageiro-cadastro.jpg')"><div class="phone-screen"><img src="/images/passageiro-cadastro.jpg" alt="Registo Rápido" /></div></div>
           <h3>Registo em Segundos</h3>
           <p>Crie a sua conta apenas com nome e número de telemóvel +245.</p>
         </div>
       </div>
 
-      <!-- TELAS MOTORISTA -->
+      <!-- TELAS MOTORISTA NA SEQUÊNCIA EXATA DO CADASTRO À OPERAÇÃO -->
       <div id="grid-motorista" class="screens-grid hidden">
         <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/motorista-radar.jpg" alt="Radar Ativo Motorista" /></div></div>
-          <h3>Radar Ativo em Tempo Real</h3>
-          <p>Fique online com um toque e receba pedidos próximos com botão S.O.S.</p>
+          <span class="step-pill">Passo 1 de 3</span>
+          <div class="phone-frame light-frame" onclick="openLightbox('/images/motorista-etapa1.jpg')"><div class="phone-screen"><img src="/images/motorista-etapa1.jpg" alt="Cadastro Etapa 1 Veículo" /></div></div>
+          <h3>1. Dados do Veículo &amp; Pessoal</h3>
+          <p>Escolha Táxi, Particular, Moto-Carro ou Motorizada e registe a matrícula.</p>
         </div>
 
         <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/motorista-ganhos.jpg" alt="Relatório de Ganhos" /></div></div>
+          <span class="step-pill">Passo 2 de 3</span>
+          <div class="phone-frame light-frame" onclick="openLightbox('/images/motorista-radar.jpg')"><div class="phone-screen"><img src="/images/motorista-radar.jpg" alt="Cadastro Etapa 2 Documentos" /></div></div>
+          <h3>2. Documentação Oficial</h3>
+          <p>Validação oficial por Bilhete de Identidade, Passaporte ou Cartão Residente.</p>
+        </div>
+
+        <div class="screen-item">
+          <span class="step-pill">Passo 3 de 3</span>
+          <div class="phone-frame light-frame" onclick="openLightbox('/images/motorista-cadastro.jpg')"><div class="phone-screen"><img src="/images/motorista-cadastro.jpg" alt="Cadastro Etapa 3 Fotos e Acesso" /></div></div>
+          <h3>3. Fotos &amp; Acesso</h3>
+          <p>Envio rápido de selfie, carta de condução (frente e verso) e telemóvel +245.</p>
+        </div>
+
+        <div class="screen-item">
+          <span class="step-pill green">Em Operação</span>
+          <div class="phone-frame light-frame" onclick="openLightbox('/images/motorista-etapa2.jpg')"><div class="phone-screen"><img src="/images/motorista-etapa2.jpg" alt="Radar Ativo em Tempo Real" /></div></div>
+          <h3>Radar Ativo em Tempo Real</h3>
+          <p>Fique online com um toque, receba chamadas próximas e conte com botão S.O.S.</p>
+        </div>
+
+        <div class="screen-item">
+          <span class="step-pill green">Financeiro</span>
+          <div class="phone-frame light-frame" onclick="openLightbox('/images/motorista-ganhos.jpg')"><div class="phone-screen"><img src="/images/motorista-ganhos.jpg" alt="Relatório de Ganhos" /></div></div>
           <h3>Relatório de Ganhos</h3>
           <p>Rendimento semanal detalhado e pagamento automático após cada corrida.</p>
         </div>
 
         <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/motorista-perfil.jpg" alt="Perfil do Motorista" /></div></div>
+          <span class="step-pill green">Conta Verificada</span>
+          <div class="phone-frame light-frame" onclick="openLightbox('/images/motorista-perfil.jpg')"><div class="phone-screen"><img src="/images/motorista-perfil.jpg" alt="Perfil Verificado e Mobile Money" /></div></div>
           <h3>Perfil Verificado &amp; Mobile Money</h3>
           <p>Gestão do veículo registado e recebimentos via Orange Money e Telecel.</p>
-        </div>
-
-        <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/motorista-etapa1.jpg" alt="Cadastro Etapa 1 Veículo" /></div></div>
-          <h3>Cadastro Etapa 1: Veículo</h3>
-          <p>Escolha Táxi, Particular, Moto-Carro ou Motorizada e registe a matrícula.</p>
-        </div>
-
-        <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/motorista-etapa2.jpg" alt="Cadastro Etapa 2 Documentos" /></div></div>
-          <h3>Cadastro Etapa 2: Documentos</h3>
-          <p>Validação oficial por Bilhete de Identidade, Passaporte ou Cartão Residente.</p>
-        </div>
-
-        <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/motorista-cadastro.jpg" alt="Cadastro Etapa 3 Fotos" /></div></div>
-          <h3>Cadastro Etapa 3: Verificação</h3>
-          <p>Envio rápido de selfie e carta de condução diretamente pelo telemóvel.</p>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- COMO FUNCIONA -->
+  <section id="como-funciona" class="section">
+    <div class="section-header">
+      <span class="eyebrow">Simples e Rápido</span>
+      <h2>Comece a usar em menos de 2 minutos</h2>
+      <p>Seja para se deslocar pela capital ou para faturar todos os dias com o seu veículo.</p>
+    </div>
+
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-number">1</div>
+        <h3>Instale na Google Play</h3>
+        <p>Descarregue gratuitamente o <strong>Nô Bai 245 Passageiro</strong> ou <strong>Motorista</strong> no seu telemóvel Android.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-number">2</div>
+        <h3>Crie a sua Conta +245</h3>
+        <p>Registe o seu número de telefone da Guiné-Bissau. Motoristas enviam os documentos diretamente pelo ecrã do aplicativo.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-number">3</div>
+        <h3>Viaje ou Receba Corridas</h3>
+        <p>Confirme o trajeto com preço fechado e código PIN de segurança, pagando em dinheiro ou carteira móvel.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- BENEFÍCIOS -->
-  <section id="beneficios" class="section">
+  <section id="beneficios" class="section" style="padding-top: 10px;">
     <div class="section-header">
       <span class="eyebrow">Vantagens da Plataforma</span>
       <h2>Soluções completas para quem circula e trabalha</h2>
@@ -641,33 +828,28 @@
         </a>
       </div>
     </div>
-  </section>
 
-  <!-- SERVIÇOS -->
-  <section id="servicos" class="section" style="padding-top: 10px;">
-    <div class="section-header">
-      <span class="eyebrow">Tudo num só aplicativo</span>
-      <h2>Escolha como quer circular ou enviar em Bissau</h2>
-      <p>Opções ágeis e acessíveis adaptadas à rotina de quem vive e empreende na Guiné-Bissau.</p>
-    </div>
-
-    <div class="cards-3">
-      <div class="feature-card">
-        <div class="icon-circle ic-amber"><i class="fa-solid fa-motorcycle"></i></div>
-        <h3>Moto-Táxi Nô Bai</h3>
-        <p>Ideal para deslocações rápidas no dia a dia, evitando engarrafamentos com tarifas transparentes.</p>
+    <!-- BANNER PARA LOJAS E RESTAURANTES -->
+    <div class="merchant-banner">
+      <div>
+        <span class="promo-tag" style="background: var(--amber); color: var(--navy);">NÔ BAI FOOD &amp; SHOP PARA EMPRESAS</span>
+        <h3>Tem restaurante, farmácia ou loja em Bissau?</h3>
+        <p>Venda os seus produtos no aplicativo Nô Bai 245 e conte com a nossa frota de estafetas verificados para entregar aos seus clientes com código PIN e rastreamento ao vivo.</p>
+        <a href="https://wa.me/245957341832?text=Ol%C3%A1%20N%C3%B4%20Bai%20245!%20Quero%20cadastrar%20minha%20loja%20ou%20restaurante%20no%20aplicativo." target="_blank" rel="noopener" class="btn-play btn-driver">
+          <i class="fa-brands fa-whatsapp"></i>
+          <div>
+            <small>Parceria Comercial</small>
+            <strong>Cadastrar Minha Loja no App</strong>
+          </div>
+        </a>
       </div>
-
-      <div class="feature-card">
-        <div class="icon-circle ic-green"><i class="fa-solid fa-taxi"></i></div>
-        <h3>Táxi &amp; Carro Particular</h3>
-        <p>Mais conforto e espaço para ir ao trabalho, faculdade, aeroporto ou viajar em família com tranquilidade.</p>
-      </div>
-
-      <div class="feature-card">
-        <div class="icon-circle ic-blue"><i class="fa-solid fa-bag-shopping"></i></div>
-        <h3>Entregas &amp; Food Shop</h3>
-        <p>Envie documentos ou peça refeições, farmácia e compras de lojas locais com entrega rastreada por PIN.</p>
+      <div style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 20px; padding: 24px;">
+        <ul class="check-list" style="margin-bottom: 0;">
+          <li><i class="fa-solid fa-store" style="color: #F59E0B;"></i> Restaurantes, pastelarias e grelhados</li>
+          <li><i class="fa-solid fa-pills" style="color: #10B981;"></i> Farmácias e produtos de saúde</li>
+          <li><i class="fa-solid fa-mobile-screen" style="color: #60A5FA;"></i> Lojas de eletrónicos, moda e cosméticos</li>
+          <li><i class="fa-solid fa-basket-shopping" style="color: #F59E0B;"></i> Minimercados e mercearias locais</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -832,6 +1014,11 @@
     </div>
   </footer>
 
+  <!-- LIGHTBOX PARA AMPLIAR TELAS -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img" src="" alt="Visualização ampliada do aplicativo Nô Bai 245" />
+  </div>
+
   <a href="https://wa.me/245957341832?text=Ol%C3%A1%20N%C3%B4%20Bai%20245!%20Quero%20saber%20mais%20sobre%20o%20aplicativo%20em%20Bissau." target="_blank" rel="noopener" class="wa-float">
     <i class="fa-brands fa-whatsapp" style="font-size: 20px;"></i>
     <span>Suporte WhatsApp</span>
@@ -843,6 +1030,13 @@
       btn.classList.add('active');
       document.getElementById('grid-passageiro').classList.toggle('hidden', tab !== 'passageiro');
       document.getElementById('grid-motorista').classList.toggle('hidden', tab !== 'motorista');
+    }
+    function openLightbox(src) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox').classList.add('open');
+    }
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
     }
   </script>
 </body>
