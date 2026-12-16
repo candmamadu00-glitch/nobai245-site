@@ -11,7 +11,13 @@
   <meta property="og:url" content="https://nobai245.com/" />
   <meta property="og:title" content="Nô Bai 245 — Mobilidade & Entregas em Bissau" />
   <meta property="og:description" content="Viaje e envie encomendas em Bissau com preço definido antes de sair, código PIN de segurança e motoristas verificados." />
-  <meta property="og:image" content="https://nobai245.com/images/passageiro-mapa.png" />
+  <meta property="og:image" content="https://nobai245.com/images/passageiro-mapa.jpg" />
+
+  <script>
+    if (window.location.pathname !== '/' && window.location.pathname !== '/index.html') {
+      window.history.replaceState(null, '', '/');
+    }
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -38,6 +44,7 @@
       background: var(--bg);
       color: var(--navy);
       line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
     }
 
     .top-bar {
@@ -63,8 +70,8 @@
       position: sticky;
       top: 0;
       z-index: 900;
-      background: rgba(255, 255, 255, 0.92);
-      backdrop-filter: blur(12px);
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
       padding: 14px 5%;
       display: flex;
@@ -91,9 +98,10 @@
       align-items: center;
       justify-content: center;
       font-size: 17px;
+      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
     }
     .logo span { color: var(--emerald); }
-    nav { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+    nav { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
     nav a { text-decoration: none; color: var(--slate); font-size: 14px; font-weight: 600; transition: color 0.2s; }
     nav a:hover { color: var(--emerald); }
     .nav-cta {
@@ -104,13 +112,16 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
+      transition: background 0.2s, transform 0.2s;
     }
-    .nav-cta:hover { background: var(--emerald); }
+    .nav-cta:hover { background: var(--emerald); transform: translateY(-1px); }
 
+    /* HERO */
     .hero {
-      background: radial-gradient(circle at top right, #1E293B 0%, #0F172A 65%);
+      background: radial-gradient(circle at 85% 20%, rgba(16, 185, 129, 0.14) 0%, transparent 45%),
+                  radial-gradient(circle at top right, #1E293B 0%, #0F172A 68%);
       color: #FFFFFF;
-      padding: 64px 5% 76px;
+      padding: 68px 5% 84px;
       overflow: hidden;
     }
     .hero-inner {
@@ -141,15 +152,15 @@
       background: #10B981;
       box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.25);
     }
-    .hero h1 { font-size: 44px; line-height: 1.14; font-weight: 800; margin-bottom: 18px; letter-spacing: -0.02em; }
+    .hero h1 { font-size: 46px; line-height: 1.12; font-weight: 800; margin-bottom: 18px; letter-spacing: -0.025em; }
     .hero h1 mark { background: none; color: var(--amber); }
-    .hero-desc { font-size: 17px; color: #CBD5E1; margin-bottom: 28px; max-width: 580px; }
-    .cta-grid { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 26px; }
+    .hero-desc { font-size: 17px; color: #CBD5E1; margin-bottom: 30px; max-width: 580px; }
+    .cta-grid { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 28px; }
     .btn-play {
       display: inline-flex;
       align-items: center;
       gap: 12px;
-      padding: 13px 20px;
+      padding: 14px 22px;
       border-radius: 14px;
       text-decoration: none;
       transition: transform 0.2s, box-shadow 0.2s;
@@ -158,75 +169,94 @@
     .btn-play i { font-size: 24px; }
     .btn-play small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; opacity: 0.85; }
     .btn-play strong { display: block; font-size: 15px; font-weight: 800; }
-    .btn-passenger { background: var(--emerald); color: #FFFFFF; box-shadow: 0 10px 25px rgba(5, 150, 105, 0.35); }
-    .btn-driver { background: var(--amber); color: var(--navy); box-shadow: 0 10px 25px rgba(245, 158, 11, 0.3); }
+    .btn-passenger { background: var(--emerald); color: #FFFFFF; box-shadow: 0 12px 28px rgba(5, 150, 105, 0.38); }
+    .btn-driver { background: var(--amber); color: var(--navy); box-shadow: 0 12px 28px rgba(245, 158, 11, 0.32); }
     .trust-row { display: flex; gap: 18px; flex-wrap: wrap; font-size: 13.5px; color: #94A3B8; font-weight: 600; }
     .trust-row i { color: #10B981; margin-right: 5px; }
 
+    /* MOLDURA DE SMARTPHONE PREMIUM */
     .hero-phone-wrap { position: relative; display: flex; justify-content: center; }
     .phone-frame {
-      width: 285px;
-      background: #090D16;
-      border-radius: 38px;
+      width: 290px;
+      background: linear-gradient(145deg, #1E293B, #090D16);
+      border-radius: 42px;
       padding: 11px;
-      border: 2px solid rgba(255, 255, 255, 0.16);
-      box-shadow: 0 28px 65px rgba(0, 0, 0, 0.55);
+      border: 2px solid rgba(255, 255, 255, 0.18);
+      box-shadow: 0 32px 70px rgba(0, 0, 0, 0.58), 0 0 0 1px rgba(255,255,255,0.06);
       position: relative;
     }
+    .phone-frame::before {
+      content: "";
+      position: absolute;
+      top: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 74px;
+      height: 18px;
+      background: #090D16;
+      border-radius: 99px;
+      z-index: 4;
+    }
     .phone-frame.light-frame {
-      background: #0F172A;
+      background: linear-gradient(145deg, #1E293B, #0F172A);
       border-color: #CBD5E1;
-      box-shadow: 0 20px 45px rgba(15, 23, 42, 0.14);
-      width: 255px;
-      border-radius: 34px;
+      box-shadow: 0 22px 48px rgba(15, 23, 42, 0.14);
+      width: 256px;
+      border-radius: 36px;
       padding: 9px;
       margin: 0 auto;
     }
+    .phone-frame.light-frame::before {
+      width: 62px;
+      height: 15px;
+      top: 15px;
+    }
     .phone-screen {
       width: 100%;
-      aspect-ratio: 9 / 17.6;
-      border-radius: 28px;
+      aspect-ratio: 9 / 17.8;
+      border-radius: 31px;
       overflow: hidden;
       background: #111827;
       position: relative;
     }
-    .phone-frame.light-frame .phone-screen { border-radius: 25px; }
+    .phone-frame.light-frame .phone-screen { border-radius: 27px; }
     .phone-screen img {
       width: 100%;
-      height: 112%;
+      height: 113%;
       object-fit: cover;
-      object-position: center 44%;
+      object-position: center 45%;
       display: block;
     }
     .floating-badge {
       position: absolute;
       background: rgba(15, 23, 42, 0.94);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(12px);
       color: #FFFFFF;
-      padding: 11px 15px;
+      padding: 12px 16px;
       border-radius: 16px;
-      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 16px 34px rgba(0, 0, 0, 0.38);
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 11px;
       font-size: 12.5px;
       z-index: 5;
     }
-    .fb-top { top: 24px; left: -18px; }
-    .fb-bottom { bottom: 28px; right: -18px; }
+    .fb-top { top: 28px; left: -24px; }
+    .fb-bottom { bottom: 32px; right: -24px; }
     .fb-icon {
-      width: 34px;
-      height: 34px;
+      width: 36px;
+      height: 36px;
       border-radius: 10px;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 15px;
+      font-size: 16px;
       flex-shrink: 0;
     }
 
-    .section { max-width: 1180px; margin: 0 auto; padding: 72px 5%; }
+    /* SECÇÕES */
+    .section { max-width: 1180px; margin: 0 auto; padding: 76px 5%; }
     .section-header { text-align: center; max-width: 720px; margin: 0 auto 48px; }
     .eyebrow {
       display: inline-block;
@@ -240,16 +270,17 @@
       border-radius: 99px;
       margin-bottom: 12px;
     }
-    .section-header h2 { font-size: 33px; line-height: 1.2; font-weight: 800; margin-bottom: 12px; }
+    .section-header h2 { font-size: 34px; line-height: 1.2; font-weight: 800; margin-bottom: 12px; letter-spacing: -0.02em; }
     .section-header p { font-size: 16px; color: var(--muted); }
 
+    /* GALERIA INTERATIVA */
     .showcase-wrap { background: #FFFFFF; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-    .tab-switch { display: flex; justify-content: center; gap: 12px; margin-bottom: 42px; flex-wrap: wrap; }
+    .tab-switch { display: flex; justify-content: center; gap: 12px; margin-bottom: 44px; flex-wrap: wrap; }
     .tab-btn {
       border: 1px solid var(--border);
       background: var(--bg);
       color: var(--slate);
-      padding: 12px 24px;
+      padding: 13px 26px;
       border-radius: 14px;
       font-family: inherit;
       font-size: 15px;
@@ -260,17 +291,30 @@
       gap: 9px;
       transition: all 0.2s;
     }
-    .tab-btn.active { background: var(--navy); color: #FFFFFF; border-color: var(--navy); box-shadow: 0 8px 20px rgba(15, 23, 42, 0.15); }
-    .screens-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 34px; justify-items: center; }
+    .tab-btn.active { background: var(--navy); color: #FFFFFF; border-color: var(--navy); box-shadow: 0 10px 24px rgba(15, 23, 42, 0.16); }
+    .screens-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 36px; justify-items: center; }
     .screens-grid.hidden { display: none; }
-    .screen-item { text-align: center; max-width: 280px; }
-    .screen-item h3 { font-size: 17px; font-weight: 800; margin: 18px 0 6px; }
-    .screen-item p { font-size: 14px; color: var(--muted); }
+    .screen-item {
+      text-align: center;
+      max-width: 285px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 24px 18px 22px;
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .screen-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 16px 36px rgba(15, 23, 42, 0.08);
+    }
+    .screen-item h3 { font-size: 17px; font-weight: 800; margin: 18px 0 6px; color: var(--navy); }
+    .screen-item p { font-size: 13.5px; color: var(--muted); line-height: 1.5; }
 
+    /* DUPLO PERFIL */
     .dual-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 24px; }
-    .profile-card { border-radius: 22px; padding: 32px; }
-    .card-driver { background: var(--navy); color: #FFFFFF; }
-    .card-passenger { background: #FFFFFF; color: var(--navy); border: 2px solid var(--emerald); box-shadow: 0 12px 30px rgba(15, 23, 42, 0.05); }
+    .profile-card { border-radius: 24px; padding: 34px; }
+    .card-driver { background: var(--navy); color: #FFFFFF; box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12); }
+    .card-passenger { background: #FFFFFF; color: var(--navy); border: 2px solid var(--emerald); box-shadow: 0 14px 32px rgba(5, 150, 105, 0.07); }
     .promo-tag { display: inline-block; padding: 5px 12px; border-radius: 99px; font-size: 11.5px; font-weight: 800; margin-bottom: 14px; }
     .card-driver .promo-tag { background: var(--amber); color: var(--navy); }
     .card-passenger .promo-tag { background: #ECFDF5; color: var(--emerald-dark); }
@@ -279,21 +323,24 @@
     .check-list { list-style: none; margin-bottom: 24px; }
     .check-list li { display: flex; align-items: center; gap: 10px; font-size: 14.5px; margin-bottom: 10px; font-weight: 600; }
 
+    /* CARDS 3 */
     .cards-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
-    .feature-card { background: #FFFFFF; border: 1px solid var(--border); border-radius: 20px; padding: 28px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04); transition: transform 0.2s; }
+    .feature-card { background: #FFFFFF; border: 1px solid var(--border); border-radius: 22px; padding: 30px; box-shadow: 0 8px 26px rgba(15, 23, 42, 0.04); transition: transform 0.2s; }
     .feature-card:hover { transform: translateY(-4px); }
-    .icon-circle { width: 50px; height: 50px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 21px; margin-bottom: 16px; }
+    .icon-circle { width: 52px; height: 52px; border-radius: 15px; display: flex; align-items: center; justify-content: center; font-size: 22px; margin-bottom: 18px; }
     .ic-green { background: #ECFDF5; color: var(--emerald); }
     .ic-amber { background: #FFFBEB; color: var(--amber-dark); }
     .ic-blue { background: #EFF6FF; color: #2563EB; }
     .feature-card h3 { font-size: 19px; font-weight: 800; margin-bottom: 8px; }
     .feature-card p { font-size: 14.5px; color: var(--muted); }
 
-    .zones-box { background: #FFFFFF; border: 1px solid var(--border); border-radius: 22px; padding: 32px; text-align: center; }
-    .zone-pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 20px; }
-    .zone-pill { background: var(--bg); border: 1px solid var(--border); color: var(--slate); padding: 8px 16px; border-radius: 99px; font-size: 13.5px; font-weight: 600; }
+    /* COBERTURA */
+    .zones-box { background: #FFFFFF; border: 1px solid var(--border); border-radius: 24px; padding: 34px; text-align: center; box-shadow: 0 8px 26px rgba(15, 23, 42, 0.03); }
+    .zone-pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 22px; }
+    .zone-pill { background: var(--bg); border: 1px solid var(--border); color: var(--slate); padding: 9px 17px; border-radius: 99px; font-size: 13.5px; font-weight: 600; }
     .zone-pill i { color: var(--emerald); margin-right: 6px; }
 
+    /* REDES SOCIAIS */
     .social-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
     .social-card { display: flex; align-items: center; gap: 16px; background: #FFFFFF; border: 1px solid var(--border); border-radius: 18px; padding: 20px 22px; text-decoration: none; color: var(--navy); box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04); transition: transform 0.2s, border-color 0.2s; }
     .social-card:hover { transform: translateY(-3px); border-color: var(--emerald); }
@@ -304,6 +351,7 @@
     .social-card strong { display: block; font-size: 16px; font-weight: 800; }
     .social-card span { display: block; font-size: 13px; color: var(--muted); }
 
+    /* FAQ & PRIVACIDADE */
     .faq-list { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
     details.faq-item { background: #FFFFFF; border: 1px solid var(--border); border-radius: 16px; padding: 18px 22px; }
     details.faq-item summary { font-weight: 800; font-size: 16px; cursor: pointer; color: var(--navy); list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
@@ -317,7 +365,7 @@
     .privacy-box p, .privacy-box li { font-size: 14.5px; color: var(--slate); margin-bottom: 10px; }
     .privacy-box ul { margin-left: 20px; }
 
-    footer { background: var(--navy); color: #94A3B8; padding: 46px 5% 32px; text-align: center; }
+    footer { background: var(--navy); color: #94A3B8; padding: 48px 5% 34px; text-align: center; }
     .footer-links { margin: 18px 0; display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; }
     .footer-links a { color: #E2E8F0; text-decoration: none; font-size: 14px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; }
     .footer-links a:hover { color: var(--amber); }
@@ -343,7 +391,7 @@
 
     @media (max-width: 900px) {
       .hero-inner { grid-template-columns: 1fr; text-align: center; }
-      .hero h1 { font-size: 33px; }
+      .hero h1 { font-size: 34px; }
       .hero-desc { margin-left: auto; margin-right: auto; }
       .cta-grid, .trust-row { justify-content: center; }
       header { flex-direction: column; padding: 12px 4%; }
@@ -429,7 +477,7 @@
 
         <div class="phone-frame">
           <div class="phone-screen">
-            <img src="images/passageiro-mapa.png" alt="Tela inicial do aplicativo Nô Bai 245 Passageiro em Bissau" />
+            <img src="/images/passageiro-mapa.jpg" alt="Tela inicial do aplicativo Nô Bai 245 Passageiro em Bissau" />
           </div>
         </div>
 
@@ -455,53 +503,53 @@
 
       <div class="tab-switch">
         <button type="button" class="tab-btn active" onclick="switchTab('passageiro', this)">
-          <i class="fa-solid fa-mobile-screen-button"></i> App Passageiro &amp; Shop
+          <i class="fa-solid fa-mobile-screen-button"></i> App Passageiro &amp; Shop (7 telas)
         </button>
         <button type="button" class="tab-btn" onclick="switchTab('motorista', this)">
-          <i class="fa-solid fa-steering-wheel"></i> App Motorista &amp; Frota
+          <i class="fa-solid fa-steering-wheel"></i> App Motorista &amp; Frota (6 telas)
         </button>
       </div>
 
       <!-- TELAS PASSAGEIRO -->
       <div id="grid-passageiro" class="screens-grid">
         <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/passageiro-mapa.png" alt="Mapa e Categorias" /></div></div>
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/passageiro-mapa.jpg" alt="Mapa e Categorias" /></div></div>
           <h3>Mapa e Categorias</h3>
           <p>Escolha Viagem, Moto, Enviar ou Comida com GPS de alta precisão em Bissau.</p>
         </div>
 
         <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/passageiro-trajeto.png" alt="Definir Trajeto e Bairros de Bissau" /></div></div>
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/passageiro-trajeto.jpg" alt="Definir Trajeto e Bairros de Bissau" /></div></div>
           <h3>Bairros e Pontos de Bissau</h3>
           <p>Seleção inteligente de bairros, paragens extras e pontos de referência locais.</p>
         </div>
 
         <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/passageiro-food.png" alt="Nô Bai Food e Shop" /></div></div>
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/passageiro-food.jpg" alt="Nô Bai Food e Shop" /></div></div>
           <h3>Nô Bai Food &amp; Shop</h3>
           <p>Restaurantes, farmácias e lojas de Bissau com entrega moto rastreada.</p>
         </div>
 
         <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/passageiro-lojas.png" alt="Departamentos e Lojas" /></div></div>
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/passageiro-lojas.jpg" alt="Departamentos e Lojas" /></div></div>
           <h3>Departamentos e Lojas</h3>
           <p>Eletrónicos, cosméticos, mercado e refeições num só catálogo.</p>
         </div>
 
         <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/passageiro-wallet.png" alt="Nô Bai Wallet" /></div></div>
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/passageiro-wallet.jpg" alt="Nô Bai Wallet" /></div></div>
           <h3>Nô Bai Wallet &amp; Perfil</h3>
           <p>Gestão de saldo disponível, extrato e assistente de voz integrado.</p>
         </div>
 
         <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/passageiro-menu.png" alt="Menu Inteligente" /></div></div>
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/passageiro-menu.jpg" alt="Menu Inteligente" /></div></div>
           <h3>Menu Inteligente</h3>
           <p>Atalhos para Casa, Trabalho, Contatos de Emergência e Central de Ajuda.</p>
         </div>
 
         <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/passageiro-cadastro.png" alt="Registo Rápido" /></div></div>
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/passageiro-cadastro.jpg" alt="Registo Rápido" /></div></div>
           <h3>Registo em Segundos</h3>
           <p>Crie a sua conta apenas com nome e número de telemóvel +245.</p>
         </div>
@@ -510,37 +558,38 @@
       <!-- TELAS MOTORISTA -->
       <div id="grid-motorista" class="screens-grid hidden">
         <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/motorista-radar.png" alt="Radar e Login Motorista" /></div></div>
-          <h3>Radar &amp; Frota Ativa</h3>
-          <p>Conexão em tempo real com pedidos próximos em Bissau.</p>
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/motorista-radar.jpg" alt="Radar Ativo Motorista" /></div></div>
+          <h3>Radar Ativo em Tempo Real</h3>
+          <p>Fique online com um toque e receba pedidos próximos com botão S.O.S.</p>
         </div>
 
         <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/motorista-etapa1.png" alt="Cadastro Etapa 1 Veículo" /></div></div>
-          <h3>Cadastro Etapa 1: Veículo</h3>
-          <p>Registo rápido de Táxi, Particular, Moto-Carro ou Motorizada.</p>
-        </div>
-
-        <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/motorista-etapa2.png" alt="Cadastro Etapa 2 Documentação" /></div></div>
-          <h3>Cadastro Etapa 2: Documentos</h3>
-          <p>Validação segura de Bilhete de Identidade ou Passaporte.</p>
-        </div>
-        <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/motorista-ganhos.png" alt="Relatório de Ganhos" /></div></div>
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/motorista-ganhos.jpg" alt="Relatório de Ganhos" /></div></div>
           <h3>Relatório de Ganhos</h3>
           <p>Rendimento semanal detalhado e pagamento automático após cada corrida.</p>
         </div>
 
         <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/motorista-perfil.png" alt="Perfil do Motorista" /></div></div>
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/motorista-perfil.jpg" alt="Perfil do Motorista" /></div></div>
           <h3>Perfil Verificado &amp; Mobile Money</h3>
           <p>Gestão do veículo registado e recebimentos via Orange Money e Telecel.</p>
         </div>
 
         <div class="screen-item">
-          <div class="phone-frame light-frame"><div class="phone-screen"><img src="images/motorista-cadastro.png" alt="Cadastro e Documentação" /></div></div>
-          <h3>Validação Digital</h3>
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/motorista-etapa1.jpg" alt="Cadastro Etapa 1 Veículo" /></div></div>
+          <h3>Cadastro Etapa 1: Veículo</h3>
+          <p>Escolha Táxi, Particular, Moto-Carro ou Motorizada e registe a matrícula.</p>
+        </div>
+
+        <div class="screen-item">
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/motorista-etapa2.jpg" alt="Cadastro Etapa 2 Documentos" /></div></div>
+          <h3>Cadastro Etapa 2: Documentos</h3>
+          <p>Validação oficial por Bilhete de Identidade, Passaporte ou Cartão Residente.</p>
+        </div>
+
+        <div class="screen-item">
+          <div class="phone-frame light-frame"><div class="phone-screen"><img src="/images/motorista-cadastro.jpg" alt="Cadastro Etapa 3 Fotos" /></div></div>
+          <h3>Cadastro Etapa 3: Verificação</h3>
           <p>Envio rápido de selfie e carta de condução diretamente pelo telemóvel.</p>
         </div>
       </div>
